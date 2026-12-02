@@ -9,8 +9,8 @@ class Outpace < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.2.1/outpace-1.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e6dbe4635d888f4eb6d620143fc19b0ecfa202caebcb10233c1d0d5dbed08e28"
+      url "https://github.com/outpace-stream/outpace-engine/archive/refs/tags/v1.5.1.tar.gz"
+      sha256 "dd1f4c0f7609e1115eac858e6927b33ab4d1e19928b4801f1bcfb5f43d970bac"
     end
     on_intel do
       url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.2.1/outpace-1.2.1-x86_64-apple-darwin.tar.gz"
