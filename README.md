@@ -19,3 +19,5 @@ From an engine checkout, run `tools/release/package_manifests.py` with explicit
 `--homebrew-root` and `--scoop-root` checkout directories, then open a PR here.
 See the [release guide](https://github.com/outpace-stream/outpace-engine/wiki/Releases-and-Versions#updating-the-homebrew-formula-and-scoop-manifest).
 Installation is checked on the native platform in GitHub Actions.
+Renovate updates only the GitHub Actions here. Its Homebrew support is off because it can't update
+a formula with a download per platform.
