@@ -9,22 +9,22 @@ class Outpace < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.7.0/outpace-1.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9e68cd286b7d3032a70ebf90a8ceb9d1e57f323749268b96c314a3dba46f2702"
+      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.8.0/outpace-1.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fceddde2ee62dc9faeecc262dc722a7a948b8ee5abddf7fac0a9bfb6bb5b812b"
     end
     on_intel do
-      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.7.0/outpace-1.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6f73fb728b054581de7f27c2c5651095607f329305493c4ff399d873c42139c5"
+      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.8.0/outpace-1.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2cb3e0472751b01d326033b9f8703194a04d91258fcf4b2f9c7432a16fbceaab"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.7.0/outpace-1.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7812ea9f9a7876b2e0e671756aac2c7744455cca0d2079abadcf7b22f79995ad"
+      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.8.0/outpace-1.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c3e8e4f1978c5b3632348adc7573f7022070fac850362165ecd57945058cfcd8"
     end
     on_intel do
-      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.7.0/outpace-1.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a3ba55969a6814855a6890298642f74ebcf59a5f28eacc10bd3dc5846a4ed471"
+      url "https://github.com/outpace-stream/outpace-engine/releases/download/v1.8.0/outpace-1.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5f945365e5854d3b63b7e40aa24c67b19452af4b3346df74a49195e25b26064e"
     end
   end
 
